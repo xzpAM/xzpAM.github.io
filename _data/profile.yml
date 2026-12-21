@@ -47,11 +47,11 @@ education:
     date: Sep. 2021 - Jun. 2025
 
 experience:
-  - name: Jushen Lab
-    logo: /assets/images/badges/jushen.jpg
+  - name: Unitree Robotics (Shanghai)
+    logo: /assets/images/badges/unitree.svg
     position: >-
       Humanoid VLA Researcher
-    date: Jul. 2026 - present
+    date: May 2026 - present
 
   - name: Zhejiang University
     logo: /assets/images/badges/ZJU.png
