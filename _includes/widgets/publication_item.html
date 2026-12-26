@@ -5,7 +5,7 @@
             {%- if item.video -%}
             <video class="w-100 rounded-sm pub-demo-video" style="display:block;margin:0 auto;object-fit:contain;" autoplay src="{{ item.video }}" poster="{{ item.cover | relative_url }}" muted loop playsinline preload="metadata" controls></video>
             {%- elsif item.cover -%}
-            <img data-src="{{ item.cover | relative_url }}" alt="{{ item.title }}" class="lazy w-100 rounded-sm" src="{{ '/assets/images/empty_300x200.png' | relative_url }}">
+            <img src="{{ item.cover | relative_url }}" alt="{{ item.title | escape }}" class="w-100 rounded-sm" loading="lazy" decoding="async">
             {%- else -%}
             <svg class="bubble-visual-hash lazy w-100 rounded-sm" data-bubble-visual-hash="{{ item.id }}" viewBox="0 0 300 200"></svg>
             {%- endif -%}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 314" width="240" height="314" role="img" aria-labelledby="title">
+  <title id="title">Iwind — offshore wind turbine</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0a1c29"/>
+      <stop offset="1" stop-color="#156476"/>
+    </linearGradient>
+    <path id="blade" d="M-3 -3 Q-11 -23 -7 -35 L-1 -86 Q0 -92 1 -86 L5 -31 Q7 -20 3 -3Z"/>
+    <g id="turbine" fill="#f6fafa">
+      <path d="M-3 0L-6 119H6L3 0Z"/>
+      <g transform="rotate(13)">
+        <use href="#blade"/>
+        <use href="#blade" transform="rotate(120)"/>
+        <use href="#blade" transform="rotate(240)"/>
+      </g>
+      <circle r="7.5" fill="#bededa" stroke="#f6fafa" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="240" height="314" fill="url(#sky)"/>
+  <g fill="none" stroke="#73d0ce" stroke-width="1.6" opacity=".56">
+    <path d="M-10 137Q60 132 111 103T256 80M-10 154C105 154 105 90 256 98M-10 171C105 171 127 99 256 116M-10 188C110 184 153 114 256 135"/>
+    <circle cx="134" cy="142" r="89" stroke-dasharray="4 7"/>
+  </g>
+  <use href="#turbine" transform="translate(29 217) scale(.34)" opacity=".6"/>
+  <use href="#turbine" transform="translate(209 207) scale(.43)" opacity=".72"/>
+  <use href="#turbine" transform="translate(134 142)"/>
+  <path d="M0 255H240V314H0Z" fill="#0a2938"/>
+  <path d="M0 256H240M15 271H58M87 268H172M109 276H149M123 285H161M95 294H129M196 266H228M36 289H62" stroke-width="2.5" stroke="#76b9bf" opacity=".67"/>
+  <text x="19" y="48" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="38" letter-spacing="-1" fill="#fff">Iwind</text>
+</svg>

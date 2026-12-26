@@ -46,6 +46,9 @@ navbar_title: Home
 
         {% if site.data.display.homepage.show_selected_publications %}
         {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
+        {% assign reviewing = pubs | where: "pub", "Under review" %}
+        {% assign published = pubs | where_exp: "paper", "paper.pub != 'Under review'" %}
+        {% assign pubs = reviewing | concat: published %}
         {% include widgets/publication_card.html publications=pubs title='<i class="fas fa-star"></i> Selected
         Publications' %}
         {% endif %}
