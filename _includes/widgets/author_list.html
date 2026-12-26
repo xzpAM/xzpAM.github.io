@@ -38,9 +38,9 @@
     {%- endif -%}
     
     {%- if info['url'] -%}
-        <a class="text-body" target="_blank" href="{{ info['url'] }}">{{ display_name }}</a>{%- if forloop.index < authors.size -%}, {% endif -%}
+        <a class="publication-authors" target="_blank" href="{{ info['url'] }}">{{ display_name }}</a>{%- if forloop.index < authors.size -%}, {% endif -%}
     {%- else -%}
-        <span class="text-body">
+        <span class="publication-authors">
             {{ display_name }}{%- if forloop.index < authors.size -%}, {% endif -%}
         </span>
     {%- endif -%}
@@ -48,13 +48,9 @@
 {%- endfor -%}
 
 {%- if has_eq_contrib or has_corresponding %}
-<mark>(
-    {%- if has_eq_contrib -%}
-        * <i> equal contribution</i>
-    {%- endif -%}
-    {%- if has_corresponding -%}
-        {%- if has_eq_contrib -%}, {% endif -%}
-        <sup>#</sup> <i> corresponding author</i>
-    {%- endif -%}
-)</mark>
+<span class="d-block text-muted">
+    {% if has_eq_contrib %}<span class="text-nowrap">* equal contribution</span>{% endif %}
+    {% if has_eq_contrib and has_corresponding %} · {% endif %}
+    {% if has_corresponding %}<span class="text-nowrap"><sup>#</sup> corresponding author</span>{% endif %}
+</span>
 {%- endif -%}
